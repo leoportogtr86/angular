@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'app-ng-class',
   templateUrl: './ng-class.component.html',
   styleUrls: ['./ng-class.component.css']

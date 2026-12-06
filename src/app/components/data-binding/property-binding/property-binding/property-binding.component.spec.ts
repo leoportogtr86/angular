@@ -1,3 +1,5 @@
+import { AppModule } from '../../../../app.module';
+import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { PropertyBindingComponent } from './property-binding.component';
@@ -8,7 +10,8 @@ describe('PropertyBindingComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ PropertyBindingComponent ]
+      imports: [AppModule],
+      providers: [provideHttpClientTesting()]
     })
     .compileComponents();
   });

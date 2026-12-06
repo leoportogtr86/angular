@@ -3,6 +3,7 @@ import { Component, OnInit } from '@angular/core';
 import {Tarefa} from './tarefa.model'
 
 @Component({
+  standalone: false,
   selector: 'app-to-do',
   templateUrl: './to-do.component.html',
   styleUrls: ['./to-do.component.css']

@@ -3,6 +3,7 @@ import { Component, OnInit } from '@angular/core';
 import {PrimeiroService} from './primeiro.service'
 
 @Component({
+  standalone: false,
   selector: 'app-primeiro',
   templateUrl: './primeiro.component.html',
   styleUrls: ['./primeiro.component.css']

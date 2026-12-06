@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'app-property-binding',
   templateUrl: './property-binding.component.html',
   styleUrls: ['./property-binding.component.css']

@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'app-capturando-eventos',
   templateUrl: './capturando-eventos.component.html',
   styleUrls: ['./capturando-eventos.component.css']
