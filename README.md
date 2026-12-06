@@ -36,3 +36,10 @@ ou
 ## Criando um componente Angular
 
     ng g c components/meuComponente
+## Executar as duas versões do exercício
+
+Use Node.js 24. Tanto na raiz como em `frontend/`, rode `npm ci`, `npm start`
+para o servidor local, `npm run build` para gerar o bundle e
+`npm test -- --watch=false` para os testes unitários com Vitest.
+Os exemplos de E2E do Protractor ficaram como referência histórica;
+o executor descontinuado não é mais instalado.

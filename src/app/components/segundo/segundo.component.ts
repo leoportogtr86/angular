@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'app-segundo',
   templateUrl: './segundo.component.html',
   styleUrls: ['./segundo.component.css']

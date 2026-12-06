@@ -4,6 +4,7 @@ import {FuncionariosService} from './funcionarios.service'
 import {Funcionario} from './funcionario.model'
 
 @Component({
+  standalone: false,
   selector: 'app-ng-for',
   templateUrl: './ng-for.component.html',
   styleUrls: ['./ng-for.component.css']

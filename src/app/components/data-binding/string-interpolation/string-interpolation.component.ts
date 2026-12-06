@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'app-string-interpolation',
   templateUrl: './string-interpolation.component.html',
   styleUrls: ['./string-interpolation.component.css']

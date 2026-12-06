@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'app-contador',
   templateUrl: './contador.component.html',
   styleUrls: ['./contador.component.css']
